@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/synt2x/dupcheck/actions/workflows/ci.yml/badge.svg)](https://github.com/synt2x/dupcheck/actions/workflows/ci.yml)
 
+**English** · [Русский](README.ru.md)
+
 🔎 A tiny CLI that checks whether a file contains an exact line. No grep patterns, no regular expressions, no network — just `yes` or `no` and a useful exit code.
 
 ## 🚀 Install
