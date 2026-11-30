@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dupcheck"
+version = "1.0.0"
+description = "Check whether a file contains an exact line"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ярослав Потевской" }]
+keywords = ["cli", "duplicates", "lines", "grep"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+dupcheck = "dupcheck:main"
+
+[tool.setuptools]
+py-modules = ["dupcheck"]
